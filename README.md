@@ -2,6 +2,8 @@
 
 I build tools for writing in Telegram and testing AI APIs.
 
+[Telegram · @Aryellea](https://t.me/Aryellea)　·　[Discord](https://discord.com/users/1175878397868658861)　·　[YouTube · @AryLabe](https://www.youtube.com/@AryLabe)
+
 ### Popular projects
 
 | Project | What you can do |
