@@ -12,3 +12,12 @@ I build tools to help others.
 | **[telegram-to-r2](https://github.com/Aporis3674/telegram-to-r2)** · Fork | Send files from Telegram to cloud storage through a bot. |
 | **[API Test CLI](https://github.com/Aporis3674/apitestllm)** | Compare AI models and measure how long each takes to return its first token. |
 
+### Open source contributions
+
+**[Smooth](https://github.com/fursonek/smooth)** · I proposed adding airplane mode and mobile hotspot controls to Quick Settings on Windows.
+
+[View my pull requests in Smooth →](https://github.com/fursonek/smooth/pulls?q=is%3Apr+author%3AAporis3674)
+
+### Languages I work with
+
+JavaScript · TypeScript · Python · Rust · C · PowerShell · Shell
