@@ -1,6 +1,6 @@
-[![Aporis — Software Developer](./orbit.svg)](https://aporis.me)
+![Aporis — Software Developer](./orbit.svg)
 
-I build tools for writing in Telegram and testing AI APIs. [Visit my website ↗](https://aporis.me)
+I build tools for writing in Telegram and testing AI APIs.
 
 ### Popular projects
 
