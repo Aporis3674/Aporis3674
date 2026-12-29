@@ -24,4 +24,4 @@ I build tools to help others.
 
 ### Public commits
 
-![42 commits across 14 active days in my public, non-fork repositories through December 29, 2026](./contributions.svg)
+![Daily commit activity in my public, non-fork repositories](./contributions.svg)
