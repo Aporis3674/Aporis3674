@@ -20,4 +20,4 @@ I build tools to help others.
 
 ### Languages I work with
 
-JavaScript · TypeScript · Python · Rust · C · PowerShell · Shell
+<img src="https://skillicons.dev/icons?i=js" width="20" height="20" align="absmiddle" alt=""> JavaScript · <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="absmiddle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=py" width="20" height="20" align="absmiddle" alt=""> Python · <img src="https://skillicons.dev/icons?i=rust" width="20" height="20" align="absmiddle" alt=""> Rust · <img src="https://skillicons.dev/icons?i=c" width="20" height="20" align="absmiddle" alt=""> C · <img src="https://skillicons.dev/icons?i=powershell" width="20" height="20" align="absmiddle" alt=""> PowerShell · <img src="https://skillicons.dev/icons?i=bash" width="20" height="20" align="absmiddle" alt=""> Shell
