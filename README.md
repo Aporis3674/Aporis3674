@@ -21,3 +21,7 @@ I build tools to help others.
 ### Languages I work with
 
 <img src="https://skillicons.dev/icons?i=js" width="20" height="20" align="absmiddle" alt=""> JavaScript · <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="absmiddle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=py" width="20" height="20" align="absmiddle" alt=""> Python · <img src="https://skillicons.dev/icons?i=rust" width="20" height="20" align="absmiddle" alt=""> Rust · <img src="https://skillicons.dev/icons?i=c" width="20" height="20" align="absmiddle" alt=""> C · <img src="https://skillicons.dev/icons?i=powershell" width="20" height="20" align="absmiddle" alt=""> PowerShell · <img src="https://skillicons.dev/icons?i=bash" width="20" height="20" align="absmiddle" alt=""> Shell
+
+### Public commits
+
+![42 commits across 14 active days in my public, non-fork repositories through December 29, 2026](./contributions.svg)
