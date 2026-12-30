@@ -8,6 +8,7 @@ I build tools to help others.
 
 | Project | What you can do |
 | :--- | :--- |
+| **[Dej · دژ](https://github.com/Aporis3674/Dej)** | Play D&D 5e in Persian or English over a local network with 24 built-in battle maps. |
 | **[<img src="./icons/telegram.svg" width="20" height="20" align="absmiddle" alt=""> TelegramFreeRich](https://github.com/Aporis3674/TelegramFreeRich)** | Compose rich-text messages for Telegram without a Premium subscription. |
 | **[telegram-to-r2](https://github.com/Aporis3674/telegram-to-r2)** · Fork | Send files from Telegram to cloud storage through a bot. |
 | **[API Test CLI](https://github.com/Aporis3674/apitestllm)** | Compare AI models and measure how long each takes to return its first token. |
